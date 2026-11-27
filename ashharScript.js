@@ -29,14 +29,6 @@ function transitionSlide() {
   headerItemsElement.classList.toggle('open')
 }
 
-window.addEventListener('load', function() {
-  // After 3 seconds, add a class to activate the hover effect
-  setTimeout(function() {
-      var mainImage = document.querySelector('.mainImage');
-      mainImage.classList.add('activateHover');
-  }, 2000); // 3000 milliseconds = 3 seconds
-});
-
 // Fetch the Google Analytics ID from a meta tag (injected via Vercel env variables)
 // const GA_MEASUREMENT_ID = document.querySelector('meta[name="ga-id"]').content;
 

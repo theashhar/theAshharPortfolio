@@ -143,19 +143,6 @@ li:not(.slash):hover {
     margin: 0 0 8vh 0;
 }
 
-.mainImage {
-width: 360px;
-transition: 0.4s cubic-bezier(.43,.28,0,1.01);
-filter: hue-rotate(180deg); 
-margin: 0 64px 0 0;
-}
-
-
-.mainImage:hover {
-    filter: hue-rotate(0deg); 
-    transform: scale(1.03);
-cursor: pointer;
-}
 .heroText {
     width: 35%;
 }
@@ -411,14 +398,6 @@ cursor: pointer;
             align-items: center;
         position: relative;
     }
-    .mainImage {
-        width: 320px;
-        margin: 0 24px 0 0;
-        }
-    .mainImage.activateHover {
-            filter: hue-rotate(0deg); 
-            transform: scale(1.06);
-        }
     .heroText {
     width: 90%;
     height: 80%;
